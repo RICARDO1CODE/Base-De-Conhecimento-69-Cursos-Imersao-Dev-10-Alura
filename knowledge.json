@@ -1,0 +1,488 @@
+[
+  {
+    "nome": "Curso Git e GitHub: compartilhando e colaborando em projetos",
+    "descricao": "Aprenda a versionar seu código e colaborar eficientemente em projetos de equipe.",
+    "data_criacao": "Lógica e Versionamento",
+    "link": "https://www.alura.com.br/curso-online-git-github-colaborando-projetos"
+  },
+  {
+    "nome": "Curso Lógica de programação: explore funções e listas",
+    "descricao": "Desenvolva suas habilidades lógicas usando estruturas fundamentais de dados e controle de fluxo.",
+    "data_criacao": "Lógica e Versionamento",
+    "link": "https://www.alura.com.br/curso-online-logica-programacao-funcoes-listas"
+  },
+  {
+    "nome": "Curso Lógica de programação: praticando com desafios",
+    "descricao": "Aplique a lógica de programação na resolução de desafios práticos para consolidar o aprendizado.",
+    "data_criacao": "Lógica e Versionamento",
+    "link": "https://www.alura.com.br/curso-online-logica-programacao-praticando-desafios"
+  },
+  {
+    "nome": "Curso Lógica de programação: mergulhe em programação com JavaScript",
+    "descricao": "Inicie na programação web e front-end utilizando os fundamentos da lógica com JavaScript.",
+    "data_criacao": "Lógica e Versionamento",
+    "link": "https://www.alura.com.br/curso-online-logica-programacao-mergulhe-programacao-javascript"
+  },
+  {
+    "nome": "Curso Git e GitHub: dominando controle de versão de código",
+    "descricao": "Domine o controle de versão de código com comandos avançados e fluxos de trabalho do Git.",
+    "data_criacao": "Lógica e Versionamento",
+    "link": "https://www.alura.com.br/curso-online-git-github-controle-versao-codigo"
+  },
+  {
+    "nome": "Curso Flask: crie uma webapp com Python",
+    "descricao": "Desenvolva sua primeira aplicação web leve e funcional utilizando o micro-framework Flask.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-flask-webapp-python"
+  },
+  {
+    "nome": "Curso Flask: avançando no desenvolvimento web com Python",
+    "descricao": "Aprofunde-se no Flask, integrando funcionalidades complexas e melhorando a arquitetura da sua webapp.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-flask-avancando-desenvolvimento-web-python"
+  },
+  {
+    "nome": "Curso Django: templates e boas práticas",
+    "descricao": "Aprenda a usar o sistema de templates do Django e aplique as melhores práticas no desenvolvimento.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-django-templates-boas-praticas"
+  },
+  {
+    "nome": "Curso Django: persistência de dados e Admin",
+    "descricao": "Domine o ORM do Django para persistir dados e utilize o painel de administração em seus projetos.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-django-persistencia-dados-admin"
+  },
+  {
+    "nome": "Curso Django: autenticação de formulários e alerta",
+    "descricao": "Implemente autenticação segura, crie formulários dinâmicos e utilize mensagens de alerta no Django.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-django-autenticacao-formularios-alerta"
+  },
+  {
+    "nome": "Curso Django: CRUD e persistência no S3",
+    "descricao": "Gerencie operações CRUD e aprenda a persistir arquivos diretamente em serviços de cloud como o Amazon S3.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-django-crud-persistencia-s3"
+  },
+  {
+    "nome": "Curso API com Django 3: Django Rest Framework",
+    "descricao": "Construa APIs robustas e escaláveis usando o poderoso Django Rest Framework.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-api-django-3-rest-framework"
+  },
+  {
+    "nome": "Curso API com Django 3: Validações, buscas, filtros e deploy",
+    "descricao": "Aprofunde-se em técnicas de validação, filtros de busca e prepare sua API para o deploy em produção.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-api-django-3-validacoes-buscas-filtros-deploy"
+  },
+  {
+    "nome": "Curso API com Django 3: Versionamento, cabeçalhos e CORS",
+    "descricao": "Gerencie diferentes versões da sua API e configure cabeçalhos e CORS para comunicação segura.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-api-django-3-versionamento-cabecalhos-cors"
+  },
+  {
+    "nome": "Curso API com Django 3: Testes, segurança e lapidações",
+    "descricao": "Garanta a qualidade da sua API através de testes rigorosos e implemente melhores práticas de segurança.",
+    "data_criacao": "Python Web",
+    "link": "https://www.alura.com.br/curso-online-api-django-3-testes-seguranca-lapidacoes"
+  },
+  {
+    "nome": "Curso Node.js: continue seu projeto full stack criando uma API com Express",
+    "descricao": "Avance no desenvolvimento Full Stack e crie a camada de API do seu projeto com Express.js.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nodejs-projeto-full-stack-api-express"
+  },
+  {
+    "nome": "Curso ORM com Node.js: desenvolvendo uma API com Sequelize e SQLite",
+    "descricao": "Aprenda a mapear objetos para o banco de dados e construir uma API utilizando o Sequelize.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-orm-nodejs-api-sequelize-sqlite"
+  },
+  {
+    "nome": "Curso ORM com Node.js: avançando nas funcionalidades do Sequelize",
+    "descricao": "Explore funcionalidades avançadas do Sequelize, como associações complexas e consultas otimizadas.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-orm-nodejs-avancando-sequelize"
+  },
+  {
+    "nome": "Curso Nest.js: criando uma API Restful",
+    "descricao": "Construa APIs robustas, escaláveis e de fácil manutenção utilizando o framework Nest.js.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nestjs-api-restful"
+  },
+  {
+    "nome": "Curso Nest.js: Persistindo dados com TypeORM e PostgreSQL",
+    "descricao": "Integre o Nest.js com TypeORM e PostgreSQL para criar a camada de persistência de dados.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nestjs-persistindo-dados-typeorm-postgresql"
+  },
+  {
+    "nome": "Curso Nest.js: lidando com migrações, relacionamentos ORM e erros em uma API",
+    "descricao": "Gerencie o schema do banco de dados com migrações e trate exceções e erros de forma profissional.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nestjs-migracoes-relacionamentos-erros"
+  },
+  {
+    "nome": "Curso Nest.js: adicionando funcionalidades com Redis, JWT e logging",
+    "descricao": "Adicione cache com Redis, implemente autenticação JWT e melhore a observabilidade com logging.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nestjs-adicionando-funcionalidades-redis-jwt-logging"
+  },
+  {
+    "nome": "Curso Node.js: criptografia e tokens JWT",
+    "descricao": "Aprenda a criptografar informações sensíveis e a gerar e validar JSON Web Tokens para segurança.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nodejs-criptografia-tokens-jwt"
+  },
+  {
+    "nome": "Curso Node.js: testes unitários e de integração",
+    "descricao": "Desenvolva testes automatizados para garantir a qualidade e a estabilidade da sua aplicação Node.js.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nodejs-testes-unitarios-integracao"
+  },
+  {
+    "nome": "Curso Node.js: lidando com buscas, filtros, paginação e erros em uma API",
+    "descricao": "Implemente funcionalidades de busca avançada e paginação em APIs, com tratamento eficaz de erros.",
+    "data_criacao": "Node.JS",
+    "link": "https://www.alura.com.br/curso-online-nodejs-buscas-filtros-paginacao-erros-api"
+  },
+  {
+    "nome": "Curso PHP: conceitos, lidando com dados, loops e mais",
+    "descricao": "Aprenda os fundamentos da linguagem PHP, desde variáveis, tipos de dados até estruturas de controle.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-conceitos-dados-loops"
+  },
+  {
+    "nome": "Curso Avançando com PHP: Arrays, Strings, Função e Web",
+    "descricao": "Explore as estruturas avançadas do PHP e comece a aplicá-las em um contexto de desenvolvimento web.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-avancando-php-arrays-strings-funcao-web"
+  },
+  {
+    "nome": "Curso PHP Strings: manipulando textos com PHP",
+    "descricao": "Domine a manipulação de strings, fundamental para o processamento de dados textuais e formulários.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-strings-manipulando-textos"
+  },
+  {
+    "nome": "Curso PHP: manipulando coleções com Arrays",
+    "descricao": "Aprofunde o uso de arrays e coleções para organizar e processar dados de forma estruturada.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-manipulando-colecoes-arrays"
+  },
+  {
+    "nome": "Curso PHP: dominando as Collections",
+    "descricao": "Domine as melhores práticas e padrões para trabalhar com collections complexas em PHP.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-dominando-collections"
+  },
+  {
+    "nome": "Curso Avançando com Orientação a Objetos com PHP: Herança, Polimorfismo e Interfaces",
+    "descricao": "Aprofunde-se nos pilares da Orientação a Objetos para criar códigos mais modulares e flexíveis.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-avancando-orientacao-objetos-php-heranca-polimorfismo-interfaces"
+  },
+  {
+    "nome": "Curso PHP Composer: Dependências, Autoload e Publicação",
+    "descricao": "Gerencie dependências do projeto e aprenda a usar o Composer para autoload e distribuição.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-composer-dependencias-autoload-publicacao"
+  },
+  {
+    "nome": "Curso PHP: Programação Funcional",
+    "descricao": "Explore o paradigma funcional em PHP, escrevendo código mais conciso e com menos efeitos colaterais.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-programacao-funcional"
+  },
+  {
+    "nome": "Curso PHP Exceptions: tratamento de erros",
+    "descricao": "Aprenda a utilizar exceções para um tratamento de erros limpo e eficaz em suas aplicações.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-exceptions-tratamento-erros"
+  },
+  {
+    "nome": "Curso PHP I/O: trabalhando com arquivos e streams",
+    "descricao": "Domine as operações de entrada/saída (Input/Output) para manipulação de arquivos e fluxos de dados.",
+    "data_criacao": "PHP",
+    "link": "https://www.alura.com.br/curso-online-php-io-arquivos-streams"
+  },
+  {
+    "nome": "Curso Java: criando a sua primeira aplicação",
+    "descricao": "Dê os primeiros passos em Java, configurando o ambiente e construindo sua aplicação inicial.",
+    "data_criacao": "Java",
+    "link": "https://www.alura.com.br/curso-online-java-primeira-aplicacao"
+  },
+  {
+    "nome": "Curso Java: aplicando a Orientação a Objetos",
+    "descricao": "Aprenda a utilizar classes, objetos, encapsulamento e outros conceitos de POO em Java.",
+    "data_criacao": "Java",
+    "link": "https://www.alura.com.br/curso-online-java-aplicando-orientacao-objetos"
+  },
+  {
+    "nome": "Curso Java: trabalhando com listas e coleções de dados",
+    "descricao": "Domine o uso das APIs de Collections do Java, como List, Set e Map, para gerenciar dados.",
+    "data_criacao": "Java",
+    "link": "https://www.alura.com.br/curso-online-java-listas-colecoes-dados"
+  },
+  {
+    "nome": "Curso Java: consumindo API, gravando arquivos e lidando com erros",
+    "descricao": "Integre-se a APIs externas, realize operações de I/O e implemente tratamento de exceções.",
+    "data_criacao": "Java",
+    "link": "https://www.alura.com.br/curso-online-java-consumindo-api-gravando-arquivos-erros"
+  },
+  {
+    "nome": "Curso Java: trabalhando com lambdas, streams e Spring Framework",
+    "descricao": "Explore as funcionalidades modernas do Java (lambdas/streams) e comece a usar o Spring Framework.",
+    "data_criacao": "Java",
+    "link": "https://www.alura.com.br/curso-online-java-lambdas-streams-spring-framework"
+  },
+  {
+    "nome": "Curso Agilidade e TDD: um dia no desenvolvimento de software",
+    "descricao": "Aplique as práticas de Desenvolvimento Orientado a Testes (TDD) e metodologias ágeis.",
+    "data_criacao": "Java e Agilidade",
+    "link": "https://www.alura.com.br/curso-online-agilidade-tdd-desenvolvimento-software"
+  },
+  {
+    "nome": "Curso Agilidade e DevOps: um dia no desenvolvimento de software",
+    "descricao": "Entenda a integração entre desenvolvimento ágil e práticas de DevOps para entrega contínua.",
+    "data_criacao": "Java e Agilidade",
+    "link": "https://www.alura.com.br/curso-online-agilidade-devops-desenvolvimento-software"
+  },
+  {
+    "nome": "Curso Microsserviços na prática: implementando com Java e Spring",
+    "descricao": "Crie e gerencie microsserviços do zero utilizando a combinação poderosa de Java e Spring Boot.",
+    "data_criacao": "Java e Microsserviços",
+    "link": "https://www.alura.com.br/curso-online-microsservicos-java-spring"
+  },
+  {
+    "nome": "Curso Microsserviços na prática: IaC com CDK e deploy na AWS",
+    "descricao": "Automatize a infraestrutura (IaC) dos seus microsserviços e faça o deploy utilizando AWS CDK.",
+    "data_criacao": "Java e Microsserviços",
+    "link": "https://www.alura.com.br/curso-online-microsservicos-iac-cdk-deploy-aws"
+  },
+  {
+    "nome": "Curso Microsserviços na prática: mensageria com RabbitMQ",
+    "descricao": "Implemente comunicação assíncrona entre microsserviços usando mensageria com RabbitMQ.",
+    "data_criacao": "Java e Microsserviços",
+    "link": "https://www.alura.com.br/curso-online-microsservicos-mensageria-rabbitmq"
+  },
+  {
+    "nome": "Curso Java e JDBC: trabalhando com um banco de dados",
+    "descricao": "Estabeleça a conexão e a comunicação com bancos de dados relacionais usando JDBC.",
+    "data_criacao": "Java e Persistência",
+    "link": "https://www.alura.com.br/curso-online-java-jdbc-banco-dados"
+  },
+  {
+    "nome": "Curso Persistência com JPA: Hibernate",
+    "descricao": "Domine o padrão JPA e a implementação Hibernate para mapeamento objeto-relacional.",
+    "data_criacao": "Java e Persistência",
+    "link": "https://www.alura.com.br/curso-online-persistencia-jpa-hibernate"
+  },
+  {
+    "nome": "Curso Java e JPA: consultas avançadas, performance e modelos complexos",
+    "descricao": "Otimize consultas e trabalhe com modelos de dados complexos para alta performance.",
+    "data_criacao": "Java e Persistência",
+    "link": "https://www.alura.com.br/curso-online-java-jpa-consultas-avancadas-performance-modelos-complexos"
+  },
+  {
+    "nome": "Curso Segurança web em Java: evitando SQL Injection, força bruta e outros ataques",
+    "descricao": "Aprenda a proteger sua aplicação Java contra as principais vulnerabilidades de segurança web.",
+    "data_criacao": "Java e Segurança",
+    "link": "https://www.alura.com.br/curso-online-seguranca-web-java-sql-injection-forca-bruta"
+  },
+  {
+    "nome": "Curso Segurança web em Java parte 2: XSS, Mass Assignment e Uploads de arquivos!",
+    "descricao": "Aprofunde as defesas contra ataques como XSS, e gerencie uploads de arquivos de forma segura.",
+    "data_criacao": "Java e Segurança",
+    "link": "https://www.alura.com.br/curso-online-seguranca-web-java-xss-mass-assignment-uploads"
+  },
+  {
+    "nome": "Curso Testes em .NET: testes de interface usando Selenium",
+    "descricao": "Automatize testes de aceitação e interface de usuário em aplicações .NET com Selenium WebDriver.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-testes-dotnet-interface-selenium"
+  },
+  {
+    "nome": "Curso Testes em .NET: integração e entrega contínua com Azure DevOps",
+    "descricao": "Configure pipelines de CI/CD para integração e entrega contínua dos seus testes e código.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-testes-dotnet-integracao-entrega-continua-azure-devops"
+  },
+  {
+    "nome": "Curso Testes em .NET: criando testes de unidade com xUnit",
+    "descricao": "Escreva testes de unidade limpos e eficientes para garantir a qualidade do seu código C# com xUnit.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-testes-dotnet-testes-unidade-xunit"
+  },
+  {
+    "nome": "Curso Testes em .NET: testando integração com banco de dados",
+    "descricao": "Aprenda a realizar testes de integração que interagem com o banco de dados de forma controlada.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-testes-dotnet-integracao-banco-dados"
+  },
+  {
+    "nome": "Curso .NET 6: criando uma web API",
+    "descricao": "Desenvolva APIs RESTful modernas e de alta performance usando o framework .NET 6.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-dotnet-6-web-api"
+  },
+  {
+    "nome": "Curso .NET 6: relacionando entidades",
+    "descricao": "Gerencie o mapeamento objeto-relacional e estabeleça relacionamentos entre entidades de dados.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-dotnet-6-relacionando-entidades"
+  },
+  {
+    "nome": "Curso C#: criando e distribuindo bibliotecas em .NET",
+    "descricao": "Construa, empacote e distribua suas próprias bibliotecas C# reutilizáveis usando o ecossistema .NET.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-csharp-distribuindo-bibliotecas-dotnet"
+  },
+  {
+    "nome": "Curso C#: Trabalhando com Arrays e Coleções",
+    "descricao": "Domine o uso e a manipulação de Arrays e estruturas de coleções no C#.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-csharp-arrays-colecoes"
+  },
+  {
+    "nome": "Curso C#: criando sua primeira aplicação",
+    "descricao": "Dê os primeiros passos na linguagem C#, criando e executando sua aplicação inicial.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-csharp-primeira-aplicacao"
+  },
+  {
+    "nome": "Curso C#: aplicando a Orientação a Objetos",
+    "descricao": "Aprenda os conceitos de classes, objetos e POO na prática da linguagem C#.",
+    "data_criacao": ".NET e C#",
+    "link": "https://www.alura.com.br/curso-online-csharp-orientacao-objetos"
+  },
+  {
+    "nome": "Curso Unity: criando um jogo metroidvania 2D",
+    "descricao": "Desenvolva um jogo completo no estilo metroidvania 2D usando a Unity e C#.",
+    "data_criacao": "Desenvolvimento de Jogos",
+    "link": "https://www.alura.com.br/curso-online-unity-jogo-metroidvania-2d"
+  },
+  {
+    "nome": "Curso Unity: criando menus, coletáveis e batalha final em um jogo 2D",
+    "descricao": "Finalize seu projeto de jogo 2D, implementando interfaces, itens de coleta e um chefe final.",
+    "data_criacao": "Desenvolvimento de Jogos",
+    "link": "https://www.alura.com.br/curso-online-unity-menus-coletaveis-batalha-final-2d"
+  },
+  {
+    "nome": "Curso Swagger: documentando suas APIs",
+    "descricao": "Use o Swagger (OpenAPI) para documentar suas APIs REST de forma clara e padronizada.",
+    "data_criacao": "Computação",
+    "link": "https://www.alura.com.br/curso-online-swagger-documentando-apis"
+  },
+  {
+    "nome": "Curso Expressões Regulares: faça buscas, validações e substituições de textos",
+    "descricao": "Domine as expressões regulares (Regex) para manipular e validar dados textuais complexos.",
+    "data_criacao": "Computação",
+    "link": "https://www.alura.com.br/curso-online-expressoes-regulares-buscas-validacoes-substituicoes"
+  },
+  {
+    "nome": "Curso Blockchain e Solidity: criando Smart Contracts e Tokens",
+    "descricao": "Desenvolva contratos inteligentes e crie seus próprios tokens na Blockchain usando Solidity.",
+    "data_criacao": "Computação",
+    "link": "https://www.alura.com.br/curso-online-blockchain-solidity-smart-contracts-tokens"
+  },
+  {
+    "nome": "Curso Começando em Programação: carreira e primeiros passos",
+    "descricao": "Guia para iniciantes, entendendo o mercado de trabalho e as diversas áreas da programação.",
+    "data_criacao": "Computação",
+    "link": "https://www.alura.com.br/curso-online-comecando-programacao-carreira-primeiros-passos"
+  },
+  {
+    "nome": "Curso UiPath: automatize processos e manipule dados",
+    "descricao": "Aprenda a construir robôs de software para automação de processos (RPA) com a ferramenta UiPath.",
+    "data_criacao": "Automação e Produtividade",
+    "link": "https://www.alura.com.br/curso-online-uipath-automatize-processos-manipule-dados"
+  },
+  {
+    "nome": "Curso Quality Assurance: plano de testes e gestão de bugs",
+    "descricao": "Crie planos de testes eficientes e gerencie o ciclo de vida dos bugs para garantir a qualidade do software.",
+    "data_criacao": "Testes e QA",
+    "link": "https://www.alura.com.br/curso-online-quality-assurance-plano-testes-gestao-bugs"
+  },
+  {
+    "nome": "Curso Cypress: automatização de testes web e CI",
+    "descricao": "Implemente testes End-to-End (E2E) com Cypress e integre-os em pipelines de Integração Contínua (CI).",
+    "data_criacao": "Testes e QA",
+    "link": "https://www.alura.com.br/curso-online-cypress-automatizacao-testes-web-ci"
+  },
+  {
+    "nome": "Curso Robot Framework: automatizando testes no padrão BDD",
+    "descricao": "Utilize o Robot Framework para escrever testes de aceitação seguindo o padrão Behavior-Driven Development (BDD).",
+    "data_criacao": "Testes e QA",
+    "link": "https://www.alura.com.br/curso-online-robot-framework-automatizando-testes-bdd"
+  },
+  {
+    "nome": "Curso QA de acessibilidade digital: encontrando e registrando barreiras de inclusão",
+    "descricao": "Avalie e teste aplicações focando em acessibilidade para garantir que todos os usuários possam utilizá-las.",
+    "data_criacao": "Testes e QA",
+    "link": "https://www.alura.com.br/curso-online-qa-acessibilidade-digital-barreiras-inclusao"
+  },
+  {
+    "nome": "Curso Qualidade de Software: escrevendo testes de maneira eficiente",
+    "descricao": "Aprimore suas técnicas para escrever testes que sejam eficientes, confiáveis e de fácil manutenção.",
+    "data_criacao": "Testes e QA",
+    "link": "https://www.alura.com.br/curso-online-qualidade-software-testes-eficientes"
+  },
+  {
+    "nome": "Curso Elixir: Sintaxe, Programação funcional e Pattern Matching",
+    "descricao": "Dê os primeiros passos na linguagem Elixir, explorando seus conceitos de programação funcional e concorrência.",
+    "data_criacao": "Elixir",
+    "link": "https://www.alura.com.br/curso-online-elixir-sintaxe-programacao-funcional-pattern-matching"
+  },
+  {
+    "nome": "Curso Elixir: Recursão, Enums e formas de execução",
+    "descricao": "Aprofunde-se em Elixir, dominando recursão, enumerações e diferentes formas de rodar o código.",
+    "data_criacao": "Elixir",
+    "link": "https://www.alura.com.br/curso-online-elixir-recursao-enums-formas-execucao"
+  },
+  {
+    "nome": "Curso Elixir Parte 3: Conhecendo o ecossistema Elixir",
+    "descricao": "Explore as ferramentas, bibliotecas e a comunidade que compõem o ecossistema Elixir para projetos reais.",
+    "data_criacao": "Elixir",
+    "link": "https://www.alura.com.br/curso-online-elixir-conhecendo-ecossistema"
+  },
+  {
+    "nome": "Curso GoLang: Fundamentos e Web",
+    "descricao": "Aprenda a linguagem Go, focando em suas bases e na construção de aplicações web e microsserviços.",
+    "data_criacao": "GoLang",
+    "link": "https://www.alura.com.br/curso-online-golang-fundamentos-web"
+  },
+  {
+    "nome": "Curso GoLang: Persistência e performance",
+    "descricao": "Otimize suas aplicações Go, dominando a persistência de dados e as técnicas de alta performance.",
+    "data_criacao": "GoLang",
+    "link": "https://www.alura.com.br/curso-online-golang-persistencia-performance"
+  },
+  {
+    "nome": "Curso Clojure: Conhecendo a sintaxe e funções",
+    "descricao": "Inicie em Clojure, entendendo sua sintaxe e o poder de suas funções para programação funcional.",
+    "data_criacao": "Clojure",
+    "link": "https://www.alura.com.br/curso-online-clojure-sintaxe-funcoes"
+  },
+  {
+    "nome": "Curso Clojure: coleções e manipulação de dados",
+    "descricao": "Aprenda a trabalhar com as estruturas de dados imutáveis do Clojure para manipulação de informações.",
+    "data_criacao": "Clojure",
+    "link": "https://www.alura.com.br/curso-online-clojure-colecoes-manipulacao-dados"
+  },
+  {
+    "nome": "Curso C e C++: avançando na linguagem",
+    "descricao": "Aprofunde seus conhecimentos em C e C++, focando em gerenciamento de memória e otimização.",
+    "data_criacao": "C e C++",
+    "link": "https://www.alura.com.br/curso-online-c-cpp-avancando-linguagem"
+  },
+  {
+    "nome": "Curso C e C++: recursos avançados",
+    "descricao": "Explore recursos avançados de C++, como a STL (Standard Template Library) e programação orientada a objetos.",
+    "data_criacao": "C e C++",
+    "link": "https://www.alura.com.br/curso-online-c-cpp-recursos-avancados"
+  }
+]
